@@ -1,0 +1,25 @@
+[2025-10-31--18-58-56 INFO actix_server::builder] starting 5 workers
+[2025-10-31--18-58-56 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2025-10-31--18-58-56 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2025-10-31--18-58-56 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2025-10-31--18-58-57 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2025-10-31--18-58-57 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2025-10-31--18-58-57 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: tLVMr3Mauq1U6JJn4oijnFCmfmbffUZmCjG4ouY7B7N
+[2025-10-31--18-58-57 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [63, 72, 11, 121, 234, 72, 154, 147, 10, 44, 157, 26, 135, 148, 115, 130, 35, 231, 70, 164, 44, 83, 134, 67, 8, 23, 166, 211, 125, 88, 55, 109, 13, 38, 168, 81, 148, 85, 132, 255, 107, 124, 167, 170, 9, 52, 228, 51, 178, 45, 202, 173, 121, 203, 25, 198, 71, 173, 13, 191, 188, 169, 217, 57]
+[2025-10-31--18-58-57 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2025-10-31--18-58-57 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey D1yu2MCJLxWLGS17JxkyVwMHEJcWRwbPyCZZcMSM8Srf
+[2025-10-31--18-58-58 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2025-10-31--18-59-00 INFO txtx::svm::deploy_program] Program Created - Program Cc42CEGfph1pY9VoQdPqGNgC6dGthgvYyNgKRAHja2rV has been deployed
+[2025-10-31--18-59-01 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2025-10-31--18-59-13 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:61518.
+[2025-10-31--18-59-22 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:61747.
+[2025-10-31--18-59-24 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:61756.
+[2025-10-31--18-59-52 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:61803.
+[2025-10-31--19-00-03 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:61996.
+[2025-10-31--19-00-04 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:62000.
+[2025-10-31--19-32-23 INFO actix_server::accept] accept thread stopped
+[2025-10-31--19-32-23 INFO actix_server::worker] shutting down idle worker
+[2025-10-31--19-32-23 INFO actix_server::worker] shutting down idle worker
+[2025-10-31--19-32-23 INFO actix_server::worker] shutting down idle worker
+[2025-10-31--19-32-23 INFO actix_server::worker] shutting down idle worker
+[2025-10-31--19-32-23 INFO actix_server::worker] shutting down idle worker
